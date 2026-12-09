@@ -139,6 +139,9 @@ These learning hubs are maintained by Microsoft Entra's Customer Experience Engi
 - [SCIMTool](https://github.com/kayasax/SCIMTool) - Provisioning visibility & SCIM 2.0 monitor for Microsoft Entra — deploy in minutes, understand events instantly.
 - [Tenant Lookup](https://gettenantpartitionweb.azurewebsites.net/) - Shows where tenant is located. Run by Microsoft 365 U.S. Government Programs team
 
+### Desktop apps
+
+- [ExodSync](https://exodsync.com/en/) - Free 100% local Windows desktop app to bulk-create, license, update, and clean up Microsoft Entra ID users and groups from Excel/CSV with interactive dry-run preview and SHA-256 audit receipts.
 
 ### Log Analytics, KQL, Logic Apps...
 
