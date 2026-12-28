@@ -135,6 +135,7 @@ These learning hubs are maintained by Microsoft Entra's Customer Experience Engi
 - [Graph Permissions Explorer](https://graphpermissions.merill.net/) - Find out what Graph APIs are accessible for each Graph Permission Scope.
 - [Graph Permissions Explorer for Terraform](https://permissions.factorlabs.pl/) - Find, select and build ready Terraform Entra ID Service Principal Graph API Permissions.
 - [idPowerToys](https://idpowertoys.merill.net) - Microsoft Entra related power toys including a Conditional Access visualizer and Entra mind maps.
+- [mowasay Free Tools](https://www.mowasay.com/free-tools/) - Browser tools for admins: compare app registrations, find the least privileged Graph permission or role, and test dynamic group rules.
 - [SCIM Playground](https://scim.dev/) - SCIM Playground is a web-based tool to help you understand and test SCIM APIs.
 - [SCIMTool](https://github.com/kayasax/SCIMTool) - Provisioning visibility & SCIM 2.0 monitor for Microsoft Entra — deploy in minutes, understand events instantly.
 - [Tenant Lookup](https://gettenantpartitionweb.azurewebsites.net/) - Shows where tenant is located. Run by Microsoft 365 U.S. Government Programs team
