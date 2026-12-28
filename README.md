@@ -123,6 +123,7 @@ These learning hubs are maintained by Microsoft Entra's Customer Experience Engi
 - [Maester](https://github.com/maester365/maester) - Automated test framework for conditional access and Entra configuration [![stars](https://badgen.net/github/stars/maester365/maester)](https://badgen.net/github/stars/maester365/maester)
 - [M365IdentityPosture](https://github.com/Noble-Effeciency13/M365IdentityPosture) - M365IdentityPosture is an extensible PowerShell framework for security posture assessment and identity governance reporting across Microsoft 365, Azure AD/Entra ID, and hybrid environments.
 - [M365Documentation](https://github.com/ThomasKur/M365Documentation) - Automatic Microsoft 365 Documentation to simplify the life of admins and consultants.
+- [m365-first-hour-toolkit](https://github.com/gregnmitchell/m365-first-hour-toolkit) - Read-only scripts for first-hour account compromise triage and tenant audits, covering inbox rules, forwarding, OAuth consents, MFA methods, and disabled-user leftovers. [![stars](https://badgen.net/github/stars/gregnmitchell/m365-first-hour-toolkit)](https://badgen.net/github/stars/gregnmitchell/m365-first-hour-toolkit)
 ### Web apps
 
 - [AADInternals - OSINT](https://aadinternals.com/osint) - OSINT web app that displays tenant information.
