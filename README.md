@@ -128,6 +128,7 @@ These learning hubs are maintained by Microsoft Entra's Customer Experience Engi
 - [AADInternals - OSINT](https://aadinternals.com/osint) - OSINT web app that displays tenant information.
 - [API Token Tools](https://apitoken.tools) - Web app to request OAuth 2.0 tokens and tools to help implement Certificate Based Authentication for App Registrations.
 - [Conditional Access Blueprint](https://www.jbaes.be/Conditional-Access-Blueprint) - Four tools to model and create CA policies.
+- [Entra Dynamic Group Rule Builder](https://www.epifive.com/tools/entra-dynamic-group-rule-builder) - Builds dynamic membership rules for users and devices with the matching PowerShell, and checks a rule that fails.
 - [EntraPulse](https://github.com/darrenjrobinson/EntraPulseLite) - AI-Powered Gateway to Microsoft Graph & Docs. Local and Cloud LLM support for Lokka and Docs/Learn MCP. 
 - [Entra Scopes](https://entrascopes.com/) - The yellow pages of Microsoft first party apps. Includes filtering by scope, FOCI and more.
 - [Entra Sign-In Url Builder](https://signin.merill.net/) - Tool to generate OAuth 2.0 authorization URLs and admin consent urls. Handy for testing SSO.
