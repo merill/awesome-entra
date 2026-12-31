@@ -137,6 +137,7 @@ These learning hubs are maintained by Microsoft Entra's Customer Experience Engi
 - [idPowerToys](https://idpowertoys.merill.net) - Microsoft Entra related power toys including a Conditional Access visualizer and Entra mind maps.
 - [SCIM Playground](https://scim.dev/) - SCIM Playground is a web-based tool to help you understand and test SCIM APIs.
 - [SCIMTool](https://github.com/kayasax/SCIMTool) - Provisioning visibility & SCIM 2.0 monitor for Microsoft Entra — deploy in minutes, understand events instantly.
+- [SMS MFA Checker](https://tekautomations.com/sms-mfa-checker/?utm_source=awesome-entra) - Find who has no second step besides text or phone codes, from the user registration CSV. Runs in the browser, nothing is uploaded.
 - [Tenant Lookup](https://gettenantpartitionweb.azurewebsites.net/) - Shows where tenant is located. Run by Microsoft 365 U.S. Government Programs team
 
 
